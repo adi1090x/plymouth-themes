@@ -78,133 +78,133 @@ sudo update-alternatives --config default.plymouth
 # update initramfs
 sudo update-initramfs -u
 ``` 
-### Previews
+# Plymouth Theme Packs
 
-<!----------------------------- Pack 1 ----------------------------->
-<details><summary>Pack 1</summary>
+---
 
-Colorful Loop|Connect
---|--
-![gif](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/14.gif)|![gif](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/16.gif)
+## Pack 1
 
-> *Open in new tab with fullscreen mode for better view*
+<details>
+<summary>▶ Click to view previews</summary>
 
-+ [Abstract Rings](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/1.gif)
-+ [Abstract Rings Alt](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/2.gif)
-+ [Alienware](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/3.gif)
-+ [Angular](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/4.gif)
-+ [Angular Alt](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/5.gif)
-+ [Black HUD](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/6.gif)
-+ [Blockchain](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/7.gif)
-+ [Circle](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/8.gif)
-+ [Circle Alt](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/9.gif)
-+ [Circle Flow](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/10.gif)
-+ [Circle HUD](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/11.gif)
-+ [Circuit](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/12.gif)
-+ [Colorful](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/13.gif)
-+ [Colorful Loop](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/14.gif)
-+ [Colorful Sliced](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/15.gif)
-+ [Connect](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/16.gif)
-+ [Cross HUD](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/17.gif)
-+ [Cubes](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/18.gif)
-+ [Cuts](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/19.gif)
-+ [Cuts Alt](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/20.gif)
+<br>
 
-</details>
-
-<!----------------------------- Pack 2 ----------------------------->
-<details><summary>Pack 2</summary>
-
-Deus Ex|Hexagon Dots
---|--
-![gif](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/25.gif)|![gif](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/37.gif)
-
-> *Open in new tab with fullscreen mode for better view*
-
-+ [Cyanide](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/21.gif)
-+ [Cybernetic](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/22.gif)
-+ [Dark Planet](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/23.gif)
-+ [Darth Vader](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/24.gif)
-+ [Deus Ex](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/25.gif)
-+ [DNA](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/26.gif)
-+ [Double](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/27.gif)
-+ [Dragon](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/28.gif)
-+ [Flame](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/29.gif)
-+ [Glitch](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/30.gif)
-+ [Glow](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/31.gif)
-+ [Green Blocks](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/32.gif)
-+ [Green Loader](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/33.gif)
-+ [Hexagon](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/34.gif)
-+ [Hexagon 2](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/35.gif)
-+ [Hexagon Alt](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/36.gif)
-+ [Hexagon Dots](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/37.gif)
-+ [Hexagon Dots Alt](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/38.gif)
-+ [Hexagon HUD](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/39.gif)
-+ [Hexagon RED](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/40.gif)
+<br>Theme 1<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/1.gif" width="300">
+<br>Theme 2<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/2.gif" width="300">
+<br>Theme 3<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/3.gif" width="300">
+<br>Theme 4<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/4.gif" width="300">
+<br>Theme 5<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/5.gif" width="300">
+<br>Theme 6<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/6.gif" width="300">
+<br>Theme 7<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/7.gif" width="300">
+<br>Theme 8<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/8.gif" width="300">
+<br>Theme 9<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/9.gif" width="300">
+<br>Theme 10<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/10.gif" width="300">
+<br>Theme 11<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/11.gif" width="300">
+<br>Theme 12<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/12.gif" width="300">
+<br>Theme 13<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/13.gif" width="300">
+<br>Theme 14<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/14.gif" width="300">
+<br>Theme 15<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/15.gif" width="300">
+<br>Theme 16<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/16.gif" width="300">
+<br>Theme 17<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/17.gif" width="300">
+<br>Theme 18<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/18.gif" width="300">
+<br>Theme 19<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/19.gif" width="300">
+<br>Theme 20<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/20.gif" width="300">
 
 </details>
 
-<!----------------------------- Pack 3 ----------------------------->
-<details><summary>Pack 3</summary>
+---
 
-Lone|Pixels
---|--
-![gif](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/53.gif)|![gif](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/59.gif)
+## Pack 2
 
-> *Open in new tab with fullscreen mode for better view*
+<details>
+<summary>▶ Click to view previews</summary>
 
-+ [Hexa Retro](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/41.gif)
-+ [Hud](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/42.gif)
-+ [Hud 2](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/43.gif)
-+ [Hud 3](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/44.gif)
-+ [Hud Space](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/45.gif)
-+ [IBM](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/46.gif)
-+ [Infinite Seal](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/47.gif)
-+ [Ironman](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/48.gif)
-+ [Liquid](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/49.gif)
-+ [Loader](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/50.gif)
-+ [Loader 2](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/51.gif)
-+ [Loader Alt](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/52.gif)
-+ [Lone](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/53.gif)
-+ [Metal Ball](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/54.gif)
-+ [Motion](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/55.gif)
-+ [Optimus](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/56.gif)
-+ [Owl](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/57.gif)
-+ [Pie](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/58.gif)
-+ [Pixels](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/59.gif)
-+ [Polaroid](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/60.gif)
+<br>
+
+<br>Theme 21<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/21.gif" width="300">
+<br>Theme 22<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/22.gif" width="300">
+<br>Theme 23<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/23.gif" width="300">
+<br>Theme 24<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/24.gif" width="300">
+<br>Theme 25<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/25.gif" width="300">
+<br>Theme 26<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/26.gif" width="300">
+<br>Theme 27<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/27.gif" width="300">
+<br>Theme 28<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/28.gif" width="300">
+<br>Theme 29<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/29.gif" width="300">
+<br>Theme 30<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/30.gif" width="300">
+<br>Theme 31<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/31.gif" width="300">
+<br>Theme 32<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/32.gif" width="300">
+<br>Theme 33<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/33.gif" width="300">
+<br>Theme 34<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/34.gif" width="300">
+<br>Theme 35<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/35.gif" width="300">
+<br>Theme 36<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/36.gif" width="300">
+<br>Theme 37<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/37.gif" width="300">
+<br>Theme 38<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/38.gif" width="300">
+<br>Theme 39<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/39.gif" width="300">
+<br>Theme 40<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/40.gif" width="300">
 
 </details>
 
-<!----------------------------- Pack 4 ----------------------------->
-<details><summary>Pack 4</summary>
+---
 
-Red Loader|Splash
---|--
-![gif](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/61.gif)|![gif](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/73.gif)
+## Pack 3
 
-> *Open in new tab with fullscreen mode for better view*
+<details>
+<summary>▶ Click to view previews</summary>
 
-+ [Red Loader](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/61.gif)
-+ [Rings](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/62.gif)
-+ [Rings 2](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/63.gif)
-+ [Rog](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/64.gif)
-+ [Rog 2](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/65.gif)
-+ [Seal](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/66.gif)
-+ [Seal 2](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/67.gif)
-+ [Seal 3](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/68.gif)
-+ [Sliced](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/69.gif)
-+ [Sphere](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/70.gif)
-+ [Spin](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/71.gif)
-+ [Spinner Alt](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/72.gif)
-+ [Splash](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/73.gif)
-+ [Square](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/74.gif)
-+ [Square Hud](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/75.gif)
-+ [Target](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/76.gif)
-+ [Target 2](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/77.gif)
-+ [Tech A](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/78.gif)
-+ [Tech B](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/79.gif)
-+ [Unrap](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/80.gif)
+<br>
+
+<br>Theme 41<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/41.gif" width="300">
+<br>Theme 42<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/42.gif" width="300">
+<br>Theme 43<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/43.gif" width="300">
+<br>Theme 44<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/44.gif" width="300">
+<br>Theme 45<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/45.gif" width="300">
+<br>Theme 46<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/46.gif" width="300">
+<br>Theme 47<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/47.gif" width="300">
+<br>Theme 48<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/48.gif" width="300">
+<br>Theme 49<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/49.gif" width="300">
+<br>Theme 50<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/50.gif" width="300">
+<br>Theme 51<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/51.gif" width="300">
+<br>Theme 52<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/52.gif" width="300">
+<br>Theme 53<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/53.gif" width="300">
+<br>Theme 54<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/54.gif" width="300">
+<br>Theme 55<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/55.gif" width="300">
+<br>Theme 56<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/56.gif" width="300">
+<br>Theme 57<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/57.gif" width="300">
+<br>Theme 58<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/58.gif" width="300">
+<br>Theme 59<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/59.gif" width="300">
+<br>Theme 60<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/60.gif" width="300">
+
+</details>
+
+---
+
+## Pack 4
+
+<details>
+<summary>▶ Click to view previews</summary>
+
+<br>
+
+<br>Theme 61<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/61.gif" width="300">
+<br>Theme 62<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/62.gif" width="300">
+<br>Theme 63<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/63.gif" width="300">
+<br>Theme 64<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/64.gif" width="300">
+<br>Theme 65<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/65.gif" width="300">
+<br>Theme 66<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/66.gif" width="300">
+<br>Theme 67<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/67.gif" width="300">
+<br>Theme 68<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/68.gif" width="300">
+<br>Theme 69<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/69.gif" width="300">
+<br>Theme 70<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/70.gif" width="300">
+<br>Theme 71<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/71.gif" width="300">
+<br>Theme 72<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/72.gif" width="300">
+<br>Theme 73<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/73.gif" width="300">
+<br>Theme 74<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/74.gif" width="300">
+<br>Theme 75<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/75.gif" width="300">
+<br>Theme 76<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/76.gif" width="300">
+<br>Theme 77<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/77.gif" width="300">
+<br>Theme 78<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/78.gif" width="300">
+<br>Theme 79<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/79.gif" width="300">
+<br>Theme 80<br><img src="https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/80.gif" width="300">
 
 </details>
 
