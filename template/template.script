@@ -3,6 +3,8 @@
 ## Github : @adi1090x
 ## Reddit : @adi1090x
 
+#values need to be added to lines 33 as well as 45
+
 // Screen size
 screen.w = Window.GetWidth();
 screen.h = Window.GetHeight();
@@ -27,7 +29,7 @@ state.time = 0.0;
 
 //--------------------------------- Refresh (Logo animation) --------------------------
 
-# cycle through all images
+# cycle through all images; first image has to be numbered 0
 for (i = 0; i < NUM; i++)
   flyingman_image[i] = Image("progress-" + i + ".png");
 flyingman_sprite = Sprite();
