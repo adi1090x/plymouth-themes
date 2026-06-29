@@ -24,22 +24,23 @@ follow [this](https://wiki.archlinux.org/index.php/plymouth) *archwiki* article 
 
 ### How to get these theme?
 
-**Download :** you can download individual themes via link below -
-<p align="center">
-  <a href="https://github.com/adi1090x/files/tree/master/plymouth-themes/themes"><img alt="undefined" src="https://img.shields.io/badge/Download-Here-orange?style=for-the-badge&logo=github"></a>
-</p>
+**Download :** you can download individual themes from [releases](https://github.com/adi1090x/plymouth-themes/releases).
 
 **Clone :** or you can clone this repository if you want - 
 ```bash
 git clone https://github.com/adi1090x/plymouth-themes.git
 ```
 
-**AUR :** If you're `archlinux`, you can install these [themes](https://aur.archlinux.org/packages/?O=0&K=adi1090x) individually with an `AUR helper like yay`
+**AUR :** If you're on `archlinux`, you can install these [themes](https://aur.archlinux.org/packages/?O=0&K=adi1090x) individually with an AUR helper like `yay`
 ```bash
 yay -S plymouth-theme-NAME-git
 ```
 > Remember to replace the underscore(\_) with an hyphen(-) in theme's NAME.
 
+### Important for Arch users
+
+If you're using the AUR package [plymouth](https://aur.archlinux.org/packages/plymouth) or [plymouth-git](https://aur.archlinux.org/packages/plymouth-git), you need to ensure that [cantarell-fonts](https://archlinux.org/packages/extra/any/cantarell-fonts/) or [ttf-dejavu](https://archlinux.org/packages/community/any/ttf-dejavu/) is installed.
+Otherwise, the password prompt to unlock a dm-crypt device won't show up.
 
 ### How to use these theme?
 
@@ -78,8 +79,6 @@ sudo update-alternatives --config default.plymouth
 sudo update-initramfs -u
 ``` 
 ### Previews
-
-Here is an [Album](https://www.buymeacoffee.com/p/44845).
 
 <!----------------------------- Pack 1 ----------------------------->
 <details><summary>Pack 1</summary>
@@ -208,6 +207,26 @@ Red Loader|Splash
 + [Unrap](https://raw.githubusercontent.com/adi1090x/files/master/plymouth-themes/previews/80.gif)
 
 </details>
+
+### Display distro logo
+
+Copy the logo file to the theme folder (e.g. `/usr/share/plymouth/themes/colorful_loop`) and then add the following content to the theme's `.script` file (e.g. `/usr/share/plymouth/themes/colorful_loop/colorful_loop.script`):
+
+```
+# display ubuntu logo
+ubuntu_image = Image("ubuntu-logo.png"); # change filename accordingly
+ubuntu_sprite = Sprite();
+
+ubuntu_sprite.SetImage(ubuntu_image);
+ubuntu_sprite.SetX(Window.GetX() + (Window.GetWidth() / 2 - ubuntu_image.GetWidth() / 2)); # center the image horizontally
+ubuntu_sprite.SetY(Window.GetHeight() - ubuntu_image.GetHeight() - 50); # display just above the bottom of the screen
+```
+
+You can display whatever image you want and even add more.
+
+The given example looks like the following when applied (`rog_2` theme used):
+
+![ubuntu-logo-preview](ubuntu-logo-preview.png)
 
 ### FYI
 + Created and tested on machine with 1366x768 resolution.
